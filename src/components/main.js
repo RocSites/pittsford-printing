@@ -28,6 +28,7 @@ import CloudUploadIcon from '@mui/icons-material/CloudUpload';
 import GoogleIcon from "../images/google_icon.png"
 import holidayPopup from "../images/xmasPop2.png"
 import holidayBlurb2025 from "../images/pp_holiday_photo-1.png"
+import holidayBlurb2026 from "../images/26_PPrint Holiday Blurb.png"
 import "./main.css"
 
 const withStyles = makeStyles(() => ({
@@ -667,7 +668,7 @@ const Main = () => {
     let isHoliday;
     //pick a date that is one day ahead of when you want the banner to go away, ex. Memorial Day this year is on a Monday (5/25), we want the banner to show 
     //all day monday but then go away on Tuesday (see line 678) today > newYearDate
-    const newYearDate = '2026-11-27';
+    const newYearDate = '2027-1-5';
 
     const checkHoliday = (date) => {
         let today = new Date()
@@ -715,10 +716,10 @@ const Main = () => {
                     >
                         <Box sx={style}>
                             <br />
-                            {/* <img class="holidayImage" src={holidayBlurb2025} /> */}
-                            <Typography style={{ textAlign: "center" }} id="modal-modal-description" sx={{ mt: 2 }}>
+                            <img class="holidayImage" src={holidayBlurb2026} />
+                            {/* <Typography style={{ textAlign: "center" }} id="modal-modal-description" sx={{ mt: 2 }}>
                                 We will be closed Thursday & Friday (11/25-11/26) in observance of Thanksgiving. We will open Monday (11/30) at 9:00am.
-                            </Typography>
+                            </Typography> */}
                             <br />
                             {/* <Typography style={{ textAlign: "center" }}>We will re-open on Monday 12/2/24.</Typography> */}
                             <br />
